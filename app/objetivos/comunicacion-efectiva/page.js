@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Comunicación Efectiva en Equipos de Trabajo: Teorías, Métodos y Dinámicas',
   description: 'Guía técnica y metodológica exhaustiva sobre el desarrollo de la comunicación asertiva en las organizaciones. Barreras, neurociencia y dinámicas grupales en México.',
-  alternates: { canonical: 'https://teambuildly.com/objetivos/comunicacion-efectiva/' }
+  alternates: { canonical: 'https://teambuildly.com/objetivos/comunicacion-efectiva/' },
+  openGraph: { url: 'https://teambuildly.com/objetivos/comunicacion-efectiva/' }
 };
 
 export default function Page() {

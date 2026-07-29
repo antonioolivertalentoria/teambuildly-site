@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en Mérida, Yucatán: Clima, Seguridad y Sedes',
   description: 'Haciendas henequeneras y reservas costeras de Yucatán para la cohesión enfocada en el descanso y bienestar laboral.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/merida/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/merida/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/merida/' }
 };
 
 export default function Page() {

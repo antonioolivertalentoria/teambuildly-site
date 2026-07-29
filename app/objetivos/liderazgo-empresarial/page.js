@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Liderazgo Empresarial y Desarrollo Directivo: Teoría y Práctica',
   description: 'El rol del líder situacional, el liderazgo consciente y dinámicas para auditar estilos de mando en mandos medios y directivos en México.',
-  alternates: { canonical: 'https://teambuildly.com/objetivos/liderazgo-empresarial/' }
+  alternates: { canonical: 'https://teambuildly.com/objetivos/liderazgo-empresarial/' },
+  openGraph: { url: 'https://teambuildly.com/objetivos/liderazgo-empresarial/' }
 };
 
 export default function Page() {

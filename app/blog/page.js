@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
-export const metadata={title:'Blog de Team Building y Clima Organizacional en México',description:'Artículos, guías técnicas y tendencias sobre gestión de talento, bienestar laboral y dinámicas de integración empresarial.',alternates:{canonical:'https://teambuildly.com/blog/'}};
+export const metadata={title:'Blog de Team Building y Clima Organizacional en México',description:'Artículos, guías técnicas y tendencias sobre gestión de talento, bienestar laboral y dinámicas de integración empresarial.',alternates:{canonical:'https://teambuildly.com/blog/'},openGraph:{url:'https://teambuildly.com/blog/'}};
 export default function Page(){
 const acts=[
 {icon:'📈',t:'Beneficios del Team Building',d:'Analizamos a fondo el impacto positivo de las dinámicas.',h:'/blog/beneficios-team-building/'},

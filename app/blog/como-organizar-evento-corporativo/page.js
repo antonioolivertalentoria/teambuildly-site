@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Cómo Organizar un Evento de Integración y Team Building: Manual RRHH',
   description: 'Cronogramas, checklists de logística, detección de necesidades y selección de proveedores para un evento sin fricciones.',
-  alternates: { canonical: 'https://teambuildly.com/blog/como-organizar-evento-corporativo/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/como-organizar-evento-corporativo/' },
+  openGraph: { url: 'https://teambuildly.com/blog/como-organizar-evento-corporativo/' }
 };
 
 export default function Page() {

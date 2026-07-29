@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en la Era Híbrida y Equipos Remotos: Estrategias RRHH',
   description: 'Estrategias para evitar el aislamiento en organizaciones remotas. Cómo estructurar una cultura digital cohesionada y cercana.',
-  alternates: { canonical: 'https://teambuildly.com/blog/team-building-equipos-remotos/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/team-building-equipos-remotos/' },
+  openGraph: { url: 'https://teambuildly.com/blog/team-building-equipos-remotos/' }
 };
 
 export default function Page() {

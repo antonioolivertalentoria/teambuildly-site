@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building para Sector Manufactura, Producción e Industria en México',
   description: 'Cómo unificar al personal operativo de planta con los mandos administrativos. Reducción de accidentes, Kaizen lúdico e integración masiva.',
-  alternates: { canonical: 'https://teambuildly.com/industrias/manufactura/' }
+  alternates: { canonical: 'https://teambuildly.com/industrias/manufactura/' },
+  openGraph: { url: 'https://teambuildly.com/industrias/manufactura/' }
 };
 
 export default function Page() {

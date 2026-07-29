@@ -6,6 +6,7 @@ export const metadata = {
   title: 'Psicología Organizacional Aplicada al Team Building en México',
   description: 'Modelo de Tuckman, roles de Belbin, seguridad psicológica y fundamentos científicos del team building. Aprende a diseñar intervenciones basadas en evidencia.',
   alternates: { canonical: 'https://teambuildly.com/psicologia-organizacional/' },
+  openGraph: { url: 'https://teambuildly.com/psicologia-organizacional/' },
 };
 
 export default function PsicologiaOrganizacional() {

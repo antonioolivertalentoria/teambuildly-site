@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building para Bancos, Finanzas y Seguros | Alto Rendimiento',
   description: 'Estrategias para atenuar la alta competencia individual, gestionar la tolerancia al riesgo compartido y reducir el estrés por cumplimiento normativo.',
-  alternates: { canonical: 'https://teambuildly.com/industrias/financiero/' }
+  alternates: { canonical: 'https://teambuildly.com/industrias/financiero/' },
+  openGraph: { url: 'https://teambuildly.com/industrias/financiero/' }
 };
 
 export default function Page() {

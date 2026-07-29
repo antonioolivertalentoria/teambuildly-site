@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
-export const metadata={title:'Team Building por Sector e Industria en México',description:'Dinámicas diseñadas a la medida del perfil de tu sector: tecnología, manufactura e industria financiera.',alternates:{canonical:'https://teambuildly.com/industrias/'}};
+export const metadata={title:'Team Building por Sector e Industria en México',description:'Dinámicas diseñadas a la medida del perfil de tu sector: tecnología, manufactura e industria financiera.',alternates:{canonical:'https://teambuildly.com/industrias/'},openGraph:{url:'https://teambuildly.com/industrias/'}};
 export default function Page(){
 const acts=[
 {icon:'💻',t:'Tecnología y Startups',d:'Equipos de desarrollo, agilidad y metodologías DevOps.',h:'/industrias/tecnologia/'},

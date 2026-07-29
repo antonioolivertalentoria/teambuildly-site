@@ -7,6 +7,7 @@ export const metadata = {
   title: 'Team Building en México — Guía Completa de Actividades e Integración Laboral',
   description: 'Descubre las mejores actividades de team building para empresas en México. Herramientas gratuitas, dinámicas de integración, guías por ciudad y recursos para RRHH.',
   alternates: { canonical: 'https://teambuildly.com/' },
+  openGraph: { url: 'https://teambuildly.com/' },
 };
 
 export default function Home() {

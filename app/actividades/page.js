@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
 import FAQSection from '../components/FAQSection';
-export const metadata={title:'Actividades de Team Building para Empresas en México',description:'Catálogo completo de actividades de team building: outdoor, indoor, virtual, RSC, rally, escape room, cocina, mindfulness, olimpiadas y gamificación.',alternates:{canonical:'https://teambuildly.com/actividades/'}};
+export const metadata={title:'Actividades de Team Building para Empresas en México',description:'Catálogo completo de actividades de team building: outdoor, indoor, virtual, RSC, rally, escape room, cocina, mindfulness, olimpiadas y gamificación.',alternates:{canonical:'https://teambuildly.com/actividades/'},openGraph:{url:'https://teambuildly.com/actividades/'}};
 export default function Actividades(){
 const acts=[
 {icon:'🌿',t:'Actividades Outdoor',d:'Olimpiadas, senderismo, kayak y supervivencia al aire libre para fortalecer vínculos y resiliencia.',h:'/actividades/outdoor/'},

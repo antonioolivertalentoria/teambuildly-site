@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
-export const metadata={title:'Herramientas y Recursos Gratuitos de Team Building',description:'Calculadoras de costos, cuestionarios de clima organizacional, test de roles Belbin y diagnósticos de equipos según Tuckman.',alternates:{canonical:'https://teambuildly.com/herramientas/'}};
+export const metadata={title:'Herramientas y Recursos Gratuitos de Team Building',description:'Calculadoras de costos, cuestionarios de clima organizacional, test de roles Belbin y diagnósticos de equipos según Tuckman.',alternates:{canonical:'https://teambuildly.com/herramientas/'},openGraph:{url:'https://teambuildly.com/herramientas/'}};
 export default function Page(){
 const acts=[
 {icon:'🧮',t:'Calculadora de Presupuesto',d:'Calcula los costos estimados de alimentación, sede y facilitación para tu evento.',h:'/herramientas/calculadora-presupuesto/'},

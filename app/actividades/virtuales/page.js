@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building Virtual: Guía Técnica y Dinámicas para Equipos Remotos',
   description: 'Todo sobre la integración virtual. Metodologías, fatiga de zoom, dinámicas interactivas y herramientas para mantener la cohesión a distancia en México.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/virtuales/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/virtuales/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/virtuales/' }
 };
 
 export default function Page() {

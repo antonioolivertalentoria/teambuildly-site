@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en Guadalajara, Jalisco: Sedes e Innovación',
   description: 'Actividades y venues para startups, tecnología e industrias creativas en la capital jalisciense y Riviera de Chapala.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/guadalajara/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/guadalajara/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/guadalajara/' }
 };
 
 export default function Page() {

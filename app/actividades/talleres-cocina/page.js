@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Talleres de Cocina Empresarial: Analogías Operativas y Liderazgo Gastronómico',
   description: 'La cocina como entorno de simulación operativa. Procesos, división del trabajo, sincronización y control de calidad en el equipo de trabajo.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/talleres-cocina/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/talleres-cocina/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/talleres-cocina/' }
 };
 
 export default function Page() {

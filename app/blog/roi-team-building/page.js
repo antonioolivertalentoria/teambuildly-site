@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Cómo Medir el ROI Financiero del Team Building Corporativo',
   description: 'La fórmula matemática para justificar el presupuesto de integración ante la junta directiva. Ahorro en rotación vs costo del evento.',
-  alternates: { canonical: 'https://teambuildly.com/blog/roi-team-building/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/roi-team-building/' },
+  openGraph: { url: 'https://teambuildly.com/blog/roi-team-building/' }
 };
 
 export default function Page() {

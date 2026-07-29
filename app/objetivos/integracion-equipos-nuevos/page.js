@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Integración de Equipos Nuevos y Onboarding Corporativo Acelerado',
   description: 'Guía exhaustiva sobre cómo estructurar dinámicas de integración para equipos recién formados. Teorías de confianza temprana y aceleración de curvas de aprendizaje en México.',
-  alternates: { canonical: 'https://teambuildly.com/objetivos/integracion-equipos-nuevos/' }
+  alternates: { canonical: 'https://teambuildly.com/objetivos/integracion-equipos-nuevos/' },
+  openGraph: { url: 'https://teambuildly.com/objetivos/integracion-equipos-nuevos/' }
 };
 
 export default function Page() {

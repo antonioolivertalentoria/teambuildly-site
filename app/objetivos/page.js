@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
-export const metadata={title:'Objetivos del Team Building: Resuelve Retos de Equipo',description:'Define qué problema quieres resolver: comunicación, rotación, resolución de conflictos, liderazgo o integración de nuevos talentos.',alternates:{canonical:'https://teambuildly.com/objetivos/'}};
+export const metadata={title:'Objetivos del Team Building: Resuelve Retos de Equipo',description:'Define qué problema quieres resolver: comunicación, rotación, resolución de conflictos, liderazgo o integración de nuevos talentos.',alternates:{canonical:'https://teambuildly.com/objetivos/'},openGraph:{url:'https://teambuildly.com/objetivos/'}};
 export default function Page(){
 const acts=[
 {icon:'💬',t:'Comunicación Efectiva',d:'Rompe las barreras de comunicación e incrementa el flujo de información.',h:'/objetivos/comunicacion-efectiva/'},

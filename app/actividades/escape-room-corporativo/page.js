@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Escape Rooms Corporativos: Fomento del Pensamiento Lateral y Liderazgo',
   description: 'Metodología de Escape Room en la empresa. Evaluación de competencias, manejo del estrés, gestión de crisis y dinámica de grupos.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/escape-room-corporativo/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/escape-room-corporativo/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/escape-room-corporativo/' }
 };
 
 export default function Page() {

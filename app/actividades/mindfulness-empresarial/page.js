@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Mindfulness Empresarial y Bienestar Mental en el Trabajo en México',
   description: 'La implementación de técnicas contemplativas en el entorno laboral. Prevención del Burnout, regulación emocional y cumplimiento de la NOM-035.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/mindfulness-empresarial/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/mindfulness-empresarial/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/mindfulness-empresarial/' }
 };
 
 export default function Page() {
