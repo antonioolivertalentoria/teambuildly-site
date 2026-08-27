@@ -1,6 +1,9 @@
 import './globals.css';
+import Script from 'next/script';
 import Header from './components/Header';
 import Footer from './components/Footer';
+
+const GA_ID = 'G-JGFJR0ZRYJ';
 
 export const metadata = {
   metadataBase: new URL('https://teambuildly.com'),
@@ -29,6 +32,7 @@ export const metadata = {
     languages: { 'es-MX': 'https://teambuildly.com' },
   },
   robots: { index: true, follow: true },
+  verification: { google: 'pkqM69s7PjGSf4sqWz7vmVTMzEj0nNQjFgd2SU1n8Ko' },
 };
 
 export default function RootLayout({ children }) {
@@ -63,6 +67,13 @@ export default function RootLayout({ children }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webSchema) }} />
       </head>
       <body>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
         <Header />
         <main>{children}</main>
         <Footer />
