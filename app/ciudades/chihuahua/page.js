@@ -17,7 +17,7 @@ export default function Page() {
     },
     {
       q: '¿Se puede hacer team building en una planta que trabaja por turnos?',
-      a: 'Sí, y en la región es lo más común. Lo que funciona es dividir al personal en grupos de 20 a 40 personas y repetir la misma dinámica en varias sesiones cortas, de dos o tres horas, para que ningún turno se quede sin cobertura y todos vivan la misma experiencia.',
+      a: 'Se puede hacer sin detener la producción, que de hecho es lo más común en la región. Lo que funciona es dividir al personal en grupos de 20 a 40 personas y repetir la misma dinámica en varias sesiones cortas, de dos o tres horas, para que ningún turno se quede sin cobertura y todos vivan la misma experiencia.',
     },
     {
       q: '¿Cuánto tiempo antes hay que reservar una sede como las Barrancas del Cobre?',
@@ -58,7 +58,7 @@ export default function Page() {
           <p>Para la comunicación entre turnos sirven los retos de construcción o de simulación en los que la mitad del equipo diseña y la otra mitad ejecuta sin poder hablar directamente, porque reproducen lo que pasa en cada cambio de turno cuando la información se queda en una bitácora incompleta. Para los supervisores nuevos, las metodologías de facilitación como <a href="/actividades/indoor/">LEGO® Serious Play®</a> ayudan a que pongan en palabras cómo quieren liderar y qué esperan de su gente.</p>
 
           <h2>Qué pedirle a un proveedor local</h2>
-          <p>Antes de contratar, pide que el proveedor te explique cómo va a conectar la actividad con el reto que tiene tu equipo y cómo te va a entregar los resultados. Un buen proveedor pregunta por la rotación, por los conflictos entre áreas y por los indicadores de la planta antes de proponer una sede o una actividad, y al final entrega un reporte con lo que el grupo se comprometió a cambiar.</p>
+          <p>Antes de contratar, pide que el proveedor te explique cómo va a conectar la actividad con el reto que tiene tu equipo y cómo te va a entregar los resultados. Un buen proveedor pregunta por la rotación, por los conflictos entre áreas y por los indicadores de la planta antes de proponer una sede o una actividad. Al terminar, entrega un reporte con lo que el grupo se comprometió a cambiar.</p>
           <p>También conviene revisar que el proveedor conozca las reglas de seguridad industrial de la empresa, porque muchas plantas exigen equipo de protección, seguros específicos y permisos para cualquier actividad física, incluso cuando se hace fuera de las instalaciones.</p>
         </div>
       </section>
