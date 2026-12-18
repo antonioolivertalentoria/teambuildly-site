@@ -28,6 +28,7 @@ export default function Footer() {
           <Link href="/ciudades/puebla/">Puebla</Link>
           <Link href="/ciudades/queretaro/">Querétaro</Link>
           <Link href="/ciudades/merida/">Mérida</Link>
+          <Link href="/ciudades/chihuahua/">Chihuahua</Link>
         </div>
         <div>
           <h4>Recursos</h4>

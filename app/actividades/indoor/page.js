@@ -14,7 +14,7 @@ return(<>
 <section className="section"><div className="container content">
 <h2>Team Building Indoor: Máximo Impacto en Espacios Controlados</h2>
 <p>Las actividades indoor representan la categoría más versátil del team building corporativo. No dependen del clima, se adaptan a cualquier tamaño de grupo y pueden realizarse en la propia oficina del cliente, salones de hotel o espacios especializados. En México, donde la temporada de lluvias puede extenderse de junio a septiembre, las opciones indoor garantizan la continuidad de los programas de integración sin interrupciones.</p>
-<p>A diferencia de lo que muchos imaginan, las dinámicas indoor no se limitan a juegos de mesa en una sala de juntas. El espectro abarca desde experiencias inmersivas de escape room con producción cinematográfica hasta la <a href="https://talentoria.com/teambuilding/" target="_blank" rel="noopener">metodología LEGO® Serious Play® para empresas</a>, una técnica de facilitación certificada que utilizan organizaciones como NASA, Google y Coca-Cola para resolver problemas complejos y alinear equipos directivos.</p>
+<p>A diferencia de lo que muchos imaginan, las dinámicas indoor no se limitan a juegos de mesa en una sala de juntas. El espectro abarca desde experiencias inmersivas de escape room con producción cinematográfica hasta la <a href="https://talentoria.com/lego/" target="_blank" rel="noopener">metodología LEGO® Serious Play® para empresas</a>, una técnica de facilitación certificada que utilizan organizaciones como NASA, Google y Coca-Cola para resolver problemas complejos y alinear equipos directivos.</p>
 
 <h2>Catálogo de Actividades Indoor</h2>
 <h3>Escape Rooms Corporativos</h3>

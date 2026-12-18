@@ -9,7 +9,7 @@ export const metadata = {
   metadataBase: new URL('https://teambuildly.com'),
   title: {
     default: 'TeamBuildly — Guía de Team Building Corporativo en México',
-    template: '%s | TeamBuildly',
+    template: '%s',
   },
   description: 'La guía más completa de team building en México. Actividades, herramientas gratuitas, dinámicas de integración y recursos para transformar equipos de trabajo en empresas mexicanas.',
   keywords: ['team building México', 'actividades de integración', 'dinámicas empresariales', 'team building CDMX', 'team building corporativo'],

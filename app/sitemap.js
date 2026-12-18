@@ -29,6 +29,7 @@ export default async function sitemap() {
     '/ciudades/puebla/',
     '/ciudades/queretaro/',
     '/ciudades/merida/',
+    '/ciudades/chihuahua/',
 
     '/objetivos/',
     '/objetivos/comunicacion-efectiva/',

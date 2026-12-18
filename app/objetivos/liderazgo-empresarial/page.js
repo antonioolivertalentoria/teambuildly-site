@@ -1,3 +1,4 @@
+import ApoyoProfesional from '../../components/ApoyoProfesional';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import FAQSection from '../../components/FAQSection';
 import RelatedLinks from '../../components/RelatedLinks';
@@ -36,6 +37,7 @@ export default function Page() {
         </div>
       </section>
       {faqs.length > 0 && <FAQSection faqs={faqs} />}
+<ApoyoProfesional href="https://talentoria.com/capacitacion-personal/" ancla="programas de capacitación para líderes" texto="Cuando el reto de fondo es de liderazgo y no de integración, conviene complementar la actividad con" cierre="que diseña Talentoría a la medida de cada empresa." />
       <section className="section">
         <div className="container">
           <RelatedLinks title="Enlaces Estratégicos" links={[{"href":"/herramientas/evaluador-roles-belbin/","label":"Herramienta: Roles Belbin","icon":"🎭"}]} />

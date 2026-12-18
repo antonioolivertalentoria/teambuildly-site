@@ -1,3 +1,4 @@
+import ApoyoProfesional from '../../components/ApoyoProfesional';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import FAQSection from '../../components/FAQSection';
 import RelatedLinks from '../../components/RelatedLinks';
@@ -42,6 +43,7 @@ export default function Page() {
         </div>
       </section>
       <FAQSection faqs={faqs} />
+<ApoyoProfesional href="https://talentoria.com/chihuahua/team-building/" ancla="team building para plantas en Chihuahua" texto="Si tu planta está en el norte del país, Talentoría hace" cierre="con diagnóstico previo y sesiones por turno." />
       <section className="section">
         <div className="container">
           <RelatedLinks title="Otros Recursos Relacionados" links={[{"href":"/actividades/olimpiadas-empresariales/","label":"Olimpiadas de Planta","icon":"🏅"}]} />

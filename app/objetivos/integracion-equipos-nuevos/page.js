@@ -1,3 +1,4 @@
+import ApoyoProfesional from '../../components/ApoyoProfesional';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import FAQSection from '../../components/FAQSection';
 import RelatedLinks from '../../components/RelatedLinks';
@@ -65,6 +66,7 @@ export default function Page() {
       </section>
 
       <FAQSection faqs={faqs} />
+<ApoyoProfesional href="https://talentoria.com/onboarding/" ancla="programa de onboarding" texto="Si la rotación de los primeros meses es el problema principal, un" cierre="como el que diseña Talentoría suele dar más resultado que un evento aislado." />
 
       <section className="section">
         <div className="container">
