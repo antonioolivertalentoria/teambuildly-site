@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Guía de Team Building en CDMX: Espacios, Logística y Dinámicas',
   description: 'La guía definitiva para la integración corporativa en Ciudad de México. Sedes, análisis de movilidad en zonas de negocios y áreas ecológicas.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/cdmx/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/cdmx/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/cdmx/' }
 };
 
 export default function Page() {

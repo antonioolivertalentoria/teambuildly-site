@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Rally de Integración Empresarial: Guía Completa y Dinámicas',
   description: 'Aprende a planificar un rally de integración para tu empresa. Dinámicas de retos secuenciales, beneficios, logística y ejemplos prácticos en México.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/rally-integracion/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/rally-integracion/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/rally-integracion/' }
 };
 
 export default function Page() {

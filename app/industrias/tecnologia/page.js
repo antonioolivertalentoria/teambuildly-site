@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building para Empresas de Tecnología y Desarrollo de Software en México',
   description: 'Estrategias de integración para ingenieros, desarrolladores y equipos ágiles (Scrum). Romper el aislamiento técnico con dinámicas creativas.',
-  alternates: { canonical: 'https://teambuildly.com/industrias/tecnologia/' }
+  alternates: { canonical: 'https://teambuildly.com/industrias/tecnologia/' },
+  openGraph: { url: 'https://teambuildly.com/industrias/tecnologia/' }
 };
 
 export default function Page() {

@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Reducción de la Rotación de Personal en México: Estrategias de RRHH',
   description: 'Cómo el sentido de pertenencia y un clima laboral favorable reducen la fuga voluntaria de talento en las empresas mexicanas.',
-  alternates: { canonical: 'https://teambuildly.com/objetivos/reducir-rotacion-personal/' }
+  alternates: { canonical: 'https://teambuildly.com/objetivos/reducir-rotacion-personal/' },
+  openGraph: { url: 'https://teambuildly.com/objetivos/reducir-rotacion-personal/' }
 };
 
 export default function Page() {

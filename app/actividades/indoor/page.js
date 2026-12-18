@@ -1,7 +1,7 @@
 import Breadcrumbs from '../../components/Breadcrumbs';
 import FAQSection from '../../components/FAQSection';
 import RelatedLinks from '../../components/RelatedLinks';
-export const metadata={title:'Actividades de Team Building Indoor para Empresas en México',description:'Escape rooms, LEGO® Serious Play®, talleres creativos y dinámicas indoor para empresas. Guía completa con costos, duración y recomendaciones.',alternates:{canonical:'https://teambuildly.com/actividades/indoor/'}};
+export const metadata={title:'Actividades de Team Building Indoor para Empresas en México',description:'Escape rooms, LEGO® Serious Play®, talleres creativos y dinámicas indoor para empresas. Guía completa con costos, duración y recomendaciones.',alternates:{canonical:'https://teambuildly.com/actividades/indoor/'},openGraph:{url:'https://teambuildly.com/actividades/indoor/'}};
 export default function Page(){
 const faqs=[
 {q:'¿Se pueden hacer actividades indoor en nuestra propia oficina?',a:'Sí, muchas dinámicas indoor están diseñadas para realizarse en salas de juntas o espacios corporativos. Los escape rooms portátiles, talleres de creatividad y dinámicas de comunicación solo requieren mesas, sillas y un facilitador profesional. Es la opción más económica y logísticamente simple.'},

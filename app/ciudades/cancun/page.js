@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building y Retiros Corporativos en Cancún y Riviera Maya',
   description: 'La hotelería de clase mundial y ecosistemas del sureste mexicano para la integración ejecutiva de alto nivel.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/cancun/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/cancun/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/cancun/' }
 };
 
 export default function Page() {

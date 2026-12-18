@@ -6,6 +6,7 @@ export const metadata = {
   title: 'Tendencias de Team Building 2025-2026 en México',
   description: 'Las tendencias más importantes en team building para 2025: IA, realidad virtual, bienestar mental, sostenibilidad y el regreso a lo presencial en empresas mexicanas.',
   alternates: { canonical: 'https://teambuildly.com/tendencias-2025/' },
+  openGraph: { url: 'https://teambuildly.com/tendencias-2025/' },
 };
 
 export default function Tendencias() {

@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en Puebla: Sedes, Cultura e Industria Automotriz',
   description: 'Aprovechamiento de la riqueza histórica del centro de Puebla y la fuerte concentración automotriz regional en Cholula y zonas aledañas.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/puebla/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/puebla/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/puebla/' }
 };
 
 export default function Page() {

@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en Monterrey, Nuevo León: Guía y Sedes',
   description: 'Sedes industriales y parajes ecológicos en Nuevo León para eventos empresariales. Chipinque, Huasteca y Fundidora.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/monterrey/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/monterrey/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/monterrey/' }
 };
 
 export default function Page() {

@@ -3,7 +3,8 @@ import Breadcrumbs from '../../components/Breadcrumbs';
 export const metadata = {
   title: 'Aviso de Privacidad — TeamBuildly',
   description: 'Aviso de privacidad para el sitio web teambuildly.com en cumplimiento de las leyes de protección de datos mexicanas.',
-  alternates: { canonical: 'https://teambuildly.com/legal/aviso-privacidad/' }
+  alternates: { canonical: 'https://teambuildly.com/legal/aviso-privacidad/' },
+  openGraph: { url: 'https://teambuildly.com/legal/aviso-privacidad/' }
 };
 
 export default function Page() {

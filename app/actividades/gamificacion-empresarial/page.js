@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Gamificación Empresarial y Diseño de Juegos Serios para RRHH',
   description: 'El uso de mecánicas y dinámicas de juego aplicadas a los procesos corporativos. Acelerar Onboardings, retención y fidelización de talento.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/gamificacion-empresarial/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/gamificacion-empresarial/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/gamificacion-empresarial/' }
 };
 
 export default function Page() {

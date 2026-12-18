@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Resolución de Conflictos Laborales: Guía Metodológica y Dinámicas',
   description: 'Cómo canalizar la tensión en la etapa Storming del equipo. Intervenciones de mediación para recuperar el clima laboral en la oficina.',
-  alternates: { canonical: 'https://teambuildly.com/objetivos/resolucion-conflictos/' }
+  alternates: { canonical: 'https://teambuildly.com/objetivos/resolucion-conflictos/' },
+  openGraph: { url: 'https://teambuildly.com/objetivos/resolucion-conflictos/' }
 };
 
 export default function Page() {

@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: '7 Errores Comunes que Destruyen el Impacto del Team Building',
   description: 'Auditoría de malas prácticas en la planificación de integraciones. Forzar la participación, omitir el debrief y falsas expectativas.',
-  alternates: { canonical: 'https://teambuildly.com/blog/errores-comunes-team-building/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/errores-comunes-team-building/' },
+  openGraph: { url: 'https://teambuildly.com/blog/errores-comunes-team-building/' }
 };
 
 export default function Page() {

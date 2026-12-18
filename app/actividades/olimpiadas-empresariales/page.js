@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Olimpiadas Empresariales: Inclusión, Competencia Sana y Sentido de Pertenencia',
   description: 'Cómo planificar competencias recreativas inclusivas para grandes volúmenes de personal. Reglas de juego y diseño inclusivo.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/olimpiadas-empresariales/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/olimpiadas-empresariales/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/olimpiadas-empresariales/' }
 };
 
 export default function Page() {

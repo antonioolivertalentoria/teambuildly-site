@@ -6,6 +6,7 @@ export const metadata = {
   title: 'Guía Completa de Team Building Corporativo en México 2025',
   description: 'Todo lo que necesitas saber sobre team building: qué es, beneficios comprobados, tipos de actividades, cómo implementarlo y cómo medir el ROI en empresas mexicanas.',
   alternates: { canonical: 'https://teambuildly.com/guia-completa/' },
+  openGraph: { url: 'https://teambuildly.com/guia-completa/' },
 };
 
 export default function GuiaCompleta() {

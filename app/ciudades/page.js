@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
 import FAQSection from '../components/FAQSection';
-export const metadata={title:'Team Building en las Principales Ciudades de México',description:'Guías y sedes de team building por ciudad en México. CDMX, Monterrey, Guadalajara, Querétaro, Puebla, Mérida y Cancún.',alternates:{canonical:'https://teambuildly.com/ciudades/'}};
+export const metadata={title:'Team Building en las Principales Ciudades de México',description:'Guías y sedes de team building por ciudad en México. CDMX, Monterrey, Guadalajara, Querétaro, Puebla, Mérida y Cancún.',alternates:{canonical:'https://teambuildly.com/ciudades/'},openGraph:{url:'https://teambuildly.com/ciudades/'}};
 export default function Page(){
 const acts=[
 {icon:'🏙️',t:'CDMX',d:'Amplia oferta de eventos corporativos en Santa Fe, Polanco y Reforma, o bosques aledaños.',h:'/ciudades/cdmx/'},

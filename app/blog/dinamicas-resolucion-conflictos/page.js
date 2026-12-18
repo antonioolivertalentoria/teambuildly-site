@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Dinámicas Prácticas para Resolver Conflictos en el Trabajo | Guía',
   description: 'Instrucciones detalladas paso a paso para implementar técnicas de resolución de fricciones dentro de tu propia oficina o sala de juntas.',
-  alternates: { canonical: 'https://teambuildly.com/blog/dinamicas-resolucion-conflictos/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/dinamicas-resolucion-conflictos/' },
+  openGraph: { url: 'https://teambuildly.com/blog/dinamicas-resolucion-conflictos/' }
 };
 
 export default function Page() {

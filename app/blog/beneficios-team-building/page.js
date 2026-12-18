@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Beneficios del Team Building para Empresas: Análisis Científico y Datos',
   description: 'Revisión profunda sobre por qué invertir en el desarrollo de equipos mejora la productividad, reduce estrés e incrementa el ROI de RRHH.',
-  alternates: { canonical: 'https://teambuildly.com/blog/beneficios-team-building/' }
+  alternates: { canonical: 'https://teambuildly.com/blog/beneficios-team-building/' },
+  openGraph: { url: 'https://teambuildly.com/blog/beneficios-team-building/' }
 };
 
 export default function Page() {

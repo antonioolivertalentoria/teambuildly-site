@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building con Propósito Social (RSC) y Ambiental en México',
   description: 'Análisis de las actividades de voluntariado y sostenibilidad como catalizador del orgullo de pertenencia en las corporaciones mexicanas.',
-  alternates: { canonical: 'https://teambuildly.com/actividades/rsc-sostenibilidad/' }
+  alternates: { canonical: 'https://teambuildly.com/actividades/rsc-sostenibilidad/' },
+  openGraph: { url: 'https://teambuildly.com/actividades/rsc-sostenibilidad/' }
 };
 
 export default function Page() {

@@ -5,7 +5,8 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Team Building en Querétaro: Logística, Parques Industriales y Sedes',
   description: 'El crecimiento de la zona de El Marqués, industria aeronáutica y opciones en Tequisquiapan o viñedos queretanos.',
-  alternates: { canonical: 'https://teambuildly.com/ciudades/queretaro/' }
+  alternates: { canonical: 'https://teambuildly.com/ciudades/queretaro/' },
+  openGraph: { url: 'https://teambuildly.com/ciudades/queretaro/' }
 };
 
 export default function Page() {
